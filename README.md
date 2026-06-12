@@ -3,7 +3,7 @@ This repository will mainly contain all my practices regarding backend developme
 No AI will be used in this repository as I want to strictly get back my raw coding skills.
 
 ## Tech Stack
-- Java 25 / Maven
+- Java 21 / Maven
 - Spring Boot
 - PostgreSQL
 - Github Actions
