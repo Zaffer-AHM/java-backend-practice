@@ -6,8 +6,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class BackendPracticesApplication {
 
-	public static void main(String[] args) {
-		SpringApplication.run(BackendPracticesApplication.class, args);
+	public static void main(String[] args) {SpringApplication.run(BackendPracticesApplication.class, args);
 	}
 
 }
